@@ -4,8 +4,7 @@ This is the first alpha Twitter Followers upload. This web application allows yo
  
 Offline you can then organize your twitter followers and friends. You can follow followers that you don't follow and unfollow friends who do not follow you, either by selecting specific users or all. You can also followers to a 'do not unfollow' list so you do not 'unfollow' those you really do not want to 'unfollow'. The same you can do with people you never ever want to start following.
  
-
-
+![](https://github.com/ErikBloem/GqTwitterFollowers/blob/master/GqTwitterFollowers.png)
 
 To allow you to start you must create a twitter app with your Twitter account at 'https://apps.twitter.com/'
  
